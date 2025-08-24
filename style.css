@@ -1,0 +1,33 @@
+body{
+    text-align: center;
+    margin-top: 15%;
+    background-color: #c8d9dc;
+}
+.btn{
+    padding: 10px 15px;
+    border-radius: 5px;
+    color: white;
+    font-size: 18px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-color: rgb(168, 154, 154);
+    cursor: pointer;
+}
+#counter-heading{
+    font-weight: bold;
+    font-size: 40px;
+    margin-left: 45PX;
+    
+}
+.increment{
+    background-color: rgb(31, 142, 13);
+    
+}
+.reset{
+    background-color: #FBC02D;
+}
+.decrement{
+    background-color: red;
+}
+#counter-value{
+    font-size: 60px;
+}
